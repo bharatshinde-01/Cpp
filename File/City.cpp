@@ -18,9 +18,9 @@ using namespace std;
           
         }
         void Write(ofstream &file) {
-            
-            file<< name << "  " ;
-            file << std <<endl;
+
+                file<< name << "  " ;
+             file << std <<endl;
             
         }
         void Read(ifstream &file ) {
